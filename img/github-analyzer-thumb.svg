@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e1a"/>
+      <stop offset="100%" style="stop-color:#0c1530"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(149,108,255,0.25)"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+    <filter id="blur2"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="600" height="240" fill="url(#bg2)"/>
+  <ellipse cx="300" cy="120" rx="220" ry="100" fill="url(#glow2)" filter="url(#blur2)"/>
+  <!-- Grid lines -->
+  <g stroke="rgba(149,108,255,0.07)" stroke-width="1">
+    <line x1="0" y1="48" x2="600" y2="48"/><line x1="0" y1="96" x2="600" y2="96"/>
+    <line x1="0" y1="144" x2="600" y2="144"/><line x1="0" y1="192" x2="600" y2="192"/>
+    <line x1="100" y1="0" x2="100" y2="240"/><line x1="200" y1="0" x2="200" y2="240"/>
+    <line x1="300" y1="0" x2="300" y2="240"/><line x1="400" y1="0" x2="400" y2="240"/>
+    <line x1="500" y1="0" x2="500" y2="240"/>
+  </g>
+  <!-- Bar chart bars -->
+  <rect x="168" y="140" width="32" height="50" rx="4" fill="rgba(149,108,255,0.5)" stroke="rgba(149,108,255,0.7)" stroke-width="1"/>
+  <rect x="214" y="100" width="32" height="90" rx="4" fill="rgba(149,108,255,0.65)" stroke="rgba(149,108,255,0.7)" stroke-width="1"/>
+  <rect x="260" y="70" width="32" height="120" rx="4" fill="rgba(149,108,255,0.8)" stroke="rgba(149,108,255,0.9)" stroke-width="1"/>
+  <rect x="306" y="90" width="32" height="100" rx="4" fill="rgba(149,108,255,0.7)" stroke="rgba(149,108,255,0.8)" stroke-width="1"/>
+  <rect x="352" y="115" width="32" height="75" rx="4" fill="rgba(149,108,255,0.55)" stroke="rgba(149,108,255,0.7)" stroke-width="1"/>
+  <rect x="398" y="130" width="32" height="60" rx="4" fill="rgba(149,108,255,0.45)" stroke="rgba(149,108,255,0.6)" stroke-width="1"/>
+  <!-- Trend line -->
+  <polyline points="184,135 230,95 276,65 322,85 368,110 414,125" fill="none" stroke="rgba(255,200,80,0.8)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Trend dots -->
+  <circle cx="184" cy="135" r="4" fill="rgba(255,200,80,0.9)"/>
+  <circle cx="230" cy="95" r="4" fill="rgba(255,200,80,0.9)"/>
+  <circle cx="276" cy="65" r="4" fill="rgba(255,200,80,0.9)"/>
+  <circle cx="322" cy="85" r="4" fill="rgba(255,200,80,0.9)"/>
+  <circle cx="368" cy="110" r="4" fill="rgba(255,200,80,0.9)"/>
+  <circle cx="414" cy="125" r="4" fill="rgba(255,200,80,0.9)"/>
+  <!-- Baseline -->
+  <line x1="150" y1="190" x2="450" y2="190" stroke="rgba(149,108,255,0.3)" stroke-width="1"/>
+  <!-- Labels -->
+  <text x="175" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">Jan</text>
+  <text x="220" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">Feb</text>
+  <text x="265" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">Mar</text>
+  <text x="310" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">Apr</text>
+  <text x="355" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">May</text>
+  <text x="398" y="208" font-family="monospace" font-size="9" fill="rgba(149,108,255,0.5)">Jun</text>
+  <!-- GitHub icon area -->
+  <circle cx="300" cy="35" r="18" fill="rgba(149,108,255,0.15)" stroke="rgba(149,108,255,0.3)" stroke-width="1"/>
+  <text x="291" y="43" font-family="Arial" font-size="18" fill="rgba(149,108,255,0.8)">⎇</text>
+</svg>
